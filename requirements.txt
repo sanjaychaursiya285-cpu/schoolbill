@@ -1,0 +1,5 @@
+streamlit==1.38.0
+supabase==2.5.0
+pandas==2.2.2
+qrcode==7.4.2
+weasyprint==60.1
